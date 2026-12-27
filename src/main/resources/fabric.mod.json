@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "playerlocator",
+  "version": "${version}",
+  "name": "Player Locator",
+  "description": "Press a key to list the coordinates and dimension of nearby players.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.playerlocator.PlayerLocatorClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
